@@ -1,6 +1,4 @@
 # Book-Pricing-Rating-Analysis
-# 📚 Book Inventory & Pricing Analysis
-
 An end-to-end data science project that scrapes real-world book data from [Books to Scrape](https://books.toscrape.com/), cleans and engineers features, explores pricing and inventory patterns, tests machine learning models for price prediction, and presents the findings in an interactive Power BI dashboard.
 
 ## Project Overview
