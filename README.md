@@ -147,5 +147,8 @@ book-inventory-pricing-analysis/
 ├── README.md
 └── requirements.txt
 ```
+<img width="1331" height="740" alt="image" src="https://github.com/user-attachments/assets/13f994a5-92e7-4e65-af41-40863c31430f" />
+
+
 ## Author
 **Aishwarya Survase**
